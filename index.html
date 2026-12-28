@@ -1,1 +1,27 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <Title>Asylum Island</Title>
+    <style>
+      body { background: black; color: white; font-family: VT323; text-align: center; padding-top: 100px; }
+      button { background: white; border: none; padding: 10px 20px; margin: 5px; cursor: pointer; }
+      </style>
+  </head>
+  <body>
+    <h1>ASYLUM ISLAND</h1>
+    <p id="text">Jodi. Wake up, you're in a mental hospital. Who am I? That's not important. The doors are locked.</p>
+    <button onclick="look()">Look around</button>
+    <button onclick="door()">Try the door</button>
 
+    <script>
+      function look() {
+
+        document.getElementById("text").innerText = "There's a bed, a window with bars, and red writing on the wall: WHY ARE WE NOT GOOD ENOUGH???";
+      }
+      function door() {
+
+        document.getElementById("text").innerText = "It's locked. Someone is coming towards the room... a visitor maybe?"
+      }
+</script>
+  </body>
+</html>
